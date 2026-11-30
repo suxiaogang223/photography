@@ -95,7 +95,7 @@ main{overflow:hidden}.intro{width:86%;max-width:1530px;margin:76px auto 56px;dis
 /* Author-written text stays outside the photo; empty captions add no space. */
 .collection-photo figcaption{display:block}
 .collection-photo .photo-meta{display:block;font-size:11px;color:var(--muted)}
-.collection-photo .photo-caption{max-width:600px;margin:14px 0 0;font-family:var(--sans);font-size:13px;line-height:2;color:#bcbcbc;white-space:pre-line;overflow-wrap:anywhere}
+.collection-photo .photo-caption,.comparison-caption .photo-caption{max-width:600px;margin:14px 0 0;font-family:var(--sans);font-size:13px;line-height:2;color:#bcbcbc;white-space:pre-line;overflow-wrap:anywhere}
 .lightbox-bottom #lightbox-caption{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;max-width:600px;margin:12px 0 0;font-family:var(--sans);font-size:13px;line-height:2;color:#d4d4d4;white-space:pre-line;overflow-wrap:anywhere}
 .lightbox-bottom #lightbox-caption.expanded{display:block;max-height:28dvh;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
 #lightbox-caption-toggle{display:block;margin-top:7px;padding:3px 0;color:#a3a3a3;font-size:11px;border-bottom:1px solid #ffffff35}

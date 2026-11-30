@@ -9581,7 +9581,7 @@
     "subtitle": "",
     "year": "",
     "category": "胶片对照",
-    "description": "最近发现gloam这个相机app特别好用，尤其是胶片模拟。这次在武侯祠，我用柯达 5207E 电影卷对比 Gloam T3 的5207E 滤镜效果，看看模拟得怎么样。\n\n胶片这边用的是 Olympus 35 RC，使用自动的曝光模式很难保证跟手机曝光严格对齐，另外它的镜头是 42mm，Gloam 里焦段不能随便选，我就用了接近的 50mm。这个「严肃」测试，能做的就是尽量把两边的构图拍得像一点（笑）\n\n整体看下来，我觉得 Gloam 的色调模拟得还不错 :)。",
+    "description": "最近发现gloam这个相机app特别好用，尤其是胶片模拟。这次在武侯祠，我用柯达 5207E 电影卷对比了 Gloam T3 的5207E 滤镜效果，看看模拟得怎么样。\n\n整体看下来，我觉得 Gloam 的5207E模拟似乎颜色有些偏暖（可能是自动白平衡的原因），不如真正的胶片色彩鲜艳：）。",
     "dateRange": {
       "start": "2026-11-28",
       "end": "2026-11-28",
@@ -9598,7 +9598,8 @@
         {
           "title": "林间排队的人群",
           "film": "wuhou-5207e-371b59aa6038d99d",
-          "simulation": "wuhou-5207e-983609db84ddf5e4"
+          "simulation": "wuhou-5207e-983609db84ddf5e4",
+          "caption": "胶片机的焦段为42mm，而gloam选择是50mm焦段，因此构图并不是完全一致"
         },
         {
           "title": "转弯的红墙步道",
@@ -9608,12 +9609,14 @@
         {
           "title": "明良千古匾额",
           "film": "wuhou-5207e-6061a61e718b129b",
-          "simulation": "wuhou-5207e-8286f85edaa66d0e"
+          "simulation": "wuhou-5207e-8286f85edaa66d0e",
+          "caption": "gloam的色调偏暖"
         },
         {
           "title": "长廊里的发光展板",
           "film": "wuhou-5207e-2ec324aaad57a7a1",
-          "simulation": "wuhou-5207e-8c4c382a11edf97d"
+          "simulation": "wuhou-5207e-8c4c382a11edf97d",
+          "caption": "这里可以看出胶片机的点测光不如手机智能，导致暗部曝光不够"
         },
         {
           "title": "灰墙石门",

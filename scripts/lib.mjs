@@ -98,6 +98,7 @@ function validateComparison(collection) {
   const media = new Map(photos.map(photo => [photo.id, photoMedium(photo, collection)]));
   for (const pair of comparison.pairs) {
     if (!pair || !isText(pair.title) || media.get(pair.film) !== 'film' || media.get(pair.simulation) !== 'digital') fail();
+    if (pair.caption !== undefined && !isText(pair.caption)) throw new Error(`对照组说明无效：${collection.id} / ${pair.title}`);
     media.delete(pair.film);
     media.delete(pair.simulation);
   }
