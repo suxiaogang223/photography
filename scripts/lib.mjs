@@ -63,7 +63,7 @@ export function validateContent(site, collections) {
     if (!validId(collection.id) || ids.has(collection.id)) throw new Error(`系列 ID 无效或重复：${collection.id}`);
     ids.add(collection.id);
     if (!collection.title || !Array.isArray(collection.photos)) throw new Error(`系列缺少标题或照片：${collection.id}`);
-    if (collection.kind !== undefined && collection.kind !== 'others') throw new Error(`系列类型无效：${collection.id}`);
+    if (collection.kind !== undefined && !['others', 'comparison'].includes(collection.kind)) throw new Error(`系列类型无效：${collection.id}`);
     if (collection.kind === 'others') {
       if (++othersCount > 1) throw new Error('只能有一个 Others 系列。');
       if (collection.dateRange) throw new Error('Others 系列不应设置拍摄日期。');
@@ -86,7 +86,22 @@ export function validateContent(site, collections) {
       }
     }
     if (collection.photos.length && !collection.photos.some(photo => photo.id === collection.cover)) throw new Error(`系列封面不存在：${collection.id}`);
+    if (collection.kind === 'comparison') validateComparison(collection);
   }
+}
+
+function validateComparison(collection) {
+  const { comparison, photos } = collection;
+  const isText = value => typeof value === 'string' && !!value.trim();
+  const fail = () => { throw new Error(`对照系列的照片配对无效：${collection.id}`); };
+  if (!Array.isArray(comparison?.pairs) || !comparison.pairs.length) fail();
+  const media = new Map(photos.map(photo => [photo.id, photoMedium(photo, collection)]));
+  for (const pair of comparison.pairs) {
+    if (!pair || !isText(pair.title) || media.get(pair.film) !== 'film' || media.get(pair.simulation) !== 'digital') fail();
+    media.delete(pair.film);
+    media.delete(pair.simulation);
+  }
+  if (media.size) fail();
 }
 
 export async function loadContent(root = ROOT) {

@@ -1,6 +1,7 @@
 import { photoMetadata } from './photo-metadata.js';
 import { renderPrint } from './print.js';
 import { photoCaption } from './photo-caption.js';
+import { setupComparison } from './comparison.js';
 
 const data = JSON.parse(document.querySelector('#gallery-data').textContent);
 const dialog = document.querySelector('.lightbox');
@@ -34,6 +35,26 @@ let printing = false;
 let printUrl = null;
 let printFilename = '';
 let printSaved = false;
+
+const comparisonToggle = document.querySelector('#lightbox-comparison');
+const comparison = setupComparison(data.photos, {
+  open(button) {
+    selection = comparison.photos;
+    openLightbox(button, true);
+  },
+  select(index) {
+    position = index;
+    dialog.classList.remove('comparing');
+    showPhoto();
+    setControlsVisible(true);
+    comparisonToggle.focus();
+  },
+  dismiss: () => dialog.close(),
+});
+comparisonToggle?.addEventListener('click', () => {
+  dialog.classList.add('comparing');
+  comparison.showForPhoto(position);
+});
 
 imageWrap.tabIndex = 0;
 imageWrap.setAttribute('role', 'button');
@@ -95,7 +116,10 @@ function showPhoto() {
   image.src = photo.variants.at(-1).src;
   image.width = photo.width;
   image.height = photo.height;
-  document.querySelector('#lightbox-title').textContent = photo.title;
+  const isComparison = selection === comparison?.photos;
+  document.querySelector('#lightbox-title').textContent = isComparison
+    ? String(Math.floor(position / 2) + 1).padStart(2, '0')
+    : photo.title;
   caption.textContent = photo.placeholder ? '布局示意插画 · 非摄影作品' : photoCaption(photo);
   caption.hidden = !caption.textContent;
   caption.classList.remove('expanded');
@@ -116,7 +140,8 @@ function showPhoto() {
   captureDetails.classList.toggle('single-column', captureReadout.hidden);
   captureExposure.hidden = !metadata.exposure;
   captureDate.hidden = !metadata.date;
-  document.querySelector('#lightbox-series').textContent = `${photo.collectionTitle} / ${photo.collectionSubtitle || ''}`;
+  const subtitle = isComparison ? '' : photo.collectionSubtitle;
+  document.querySelector('#lightbox-series').textContent = [photo.collectionTitle, subtitle].filter(Boolean).join(' / ');
   document.querySelector('#lightbox-count').textContent = `${String(position + 1).padStart(2, '0')} / ${String(selection.length).padStart(2, '0')}`;
   previous.disabled = position === 0;
   next.disabled = position === selection.length - 1;
@@ -135,6 +160,19 @@ function changePhoto(delta) {
   showPhoto();
 }
 
+function openLightbox(button, paired = false) {
+  returnFocus = button;
+  dialog.classList.toggle('comparing', paired);
+  if (!paired) showPhoto();
+  dialog.showModal();
+  document.body.classList.add('viewer-open');
+  if (paired) comparison.close.focus();
+  else {
+    setControlsVisible(true);
+    close.focus();
+  }
+}
+
 document.querySelectorAll('[data-photo]').forEach(button => {
   button.addEventListener('click', () => {
     const photo = data.photos.find(item => item.id === button.dataset.photo);
@@ -143,12 +181,7 @@ document.querySelectorAll('[data-photo]').forEach(button => {
     const visibleIds = grid ? [...grid.querySelectorAll('figure:not([hidden]) [data-photo]')].map(item => item.dataset.photo) : null;
     selection = visibleIds ? visibleIds.map(id => data.photos.find(item => item.id === id)) : data.photos.filter(item => item.collection === photo.collection);
     position = selection.findIndex(item => item.id === photo.id);
-    returnFocus = button;
-    showPhoto();
-    dialog.showModal();
-    document.body.classList.add('viewer-open');
-    setControlsVisible(true);
-    close.focus();
+    openLightbox(button);
   });
 });
 
@@ -222,6 +255,7 @@ imageWrap.addEventListener('keydown', event => {
 });
 dialog.addEventListener('close', () => {
   document.body.classList.remove('viewer-open');
+  dialog.classList.remove('comparing');
   setControlsVisible(false);
   resetZoom();
   image.removeAttribute('src');
@@ -229,9 +263,15 @@ dialog.addEventListener('close', () => {
 });
 dialog.addEventListener('keydown', event => {
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    const delta = event.key === 'ArrowLeft' ? -1 : 1;
+    if (dialog.classList.contains('comparing')) {
+      event.preventDefault();
+      comparison.step(delta);
+      return;
+    }
     if (imageWrap.classList.contains('zoomed')) return;
     event.preventDefault();
-    changePhoto(event.key === 'ArrowLeft' ? -1 : 1);
+    changePhoto(delta);
   }
 });
 fit.addEventListener('click', () => {

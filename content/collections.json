@@ -9573,5 +9573,1454 @@
       "datedPhotos": 24,
       "totalPhotos": 24
     }
+  },
+  {
+    "id": "wuhou-5207e",
+    "kind": "comparison",
+    "title": "武侯祠",
+    "subtitle": "",
+    "year": "",
+    "category": "胶片对照",
+    "description": "最近发现 Gloam 挺好玩，分类也比 Dazz 清楚。这次在武侯祠，我用柯达 5207E 胶卷对比 Gloam T3 的同名模式，看看模拟得怎么样。\n\n胶片这边用的是新买的 Olympus 35 RC，自动曝光很难跟手机对齐。它的镜头是 42mm，Gloam 里焦段不能随便选，我就用了接近的 50mm。这个「严肃」测试，能做的就是尽量把两边的构图拍得像一点。\n\n整组看下来，我觉得 Gloam 的色调模拟得还不错。",
+    "dateRange": {
+      "start": "2026-11-28",
+      "end": "2026-11-28",
+      "source": "拍摄日期"
+    },
+    "cover": "wuhou-5207e-6061a61e718b129b",
+    "comparison": {
+      "pairs": [
+        {
+          "title": "红墙、树干和草地",
+          "film": "wuhou-5207e-c17ae28a50d485ec",
+          "simulation": "wuhou-5207e-9878a7199b6710d1"
+        },
+        {
+          "title": "拱门前的游客",
+          "film": "wuhou-5207e-706061b15e684905",
+          "simulation": "wuhou-5207e-15b01ad927dd22f4"
+        },
+        {
+          "title": "林间排队的人群",
+          "film": "wuhou-5207e-371b59aa6038d99d",
+          "simulation": "wuhou-5207e-983609db84ddf5e4"
+        },
+        {
+          "title": "转弯的红墙步道",
+          "film": "wuhou-5207e-6864b6408270faa6",
+          "simulation": "wuhou-5207e-8b1503e5b6e8f25d"
+        },
+        {
+          "title": "明良千古匾额",
+          "film": "wuhou-5207e-6061a61e718b129b",
+          "simulation": "wuhou-5207e-8286f85edaa66d0e"
+        },
+        {
+          "title": "长廊里的发光展板",
+          "film": "wuhou-5207e-2ec324aaad57a7a1",
+          "simulation": "wuhou-5207e-8c4c382a11edf97d"
+        },
+        {
+          "title": "灰墙石门",
+          "film": "wuhou-5207e-0ccaebfd837e1d61",
+          "simulation": "wuhou-5207e-a686a3cbe20b6eb1"
+        },
+        {
+          "title": "丞相咖啡窗口",
+          "film": "wuhou-5207e-b216cbd5dcaa6994",
+          "simulation": "wuhou-5207e-b7f7b8f60ec95614"
+        },
+        {
+          "title": "红墙前的草坪",
+          "film": "wuhou-5207e-7db3bb2b3edcde41",
+          "simulation": "wuhou-5207e-b360b479f2d9d374"
+        },
+        {
+          "title": "树间的石柱和院墙",
+          "film": "wuhou-5207e-6ac9a56c81deecf9",
+          "simulation": "wuhou-5207e-1664e76102425c3a"
+        },
+        {
+          "title": "树影落在灰砖墙上",
+          "film": "wuhou-5207e-08e8c446cc02d32f",
+          "simulation": "wuhou-5207e-8a08ec096298ae6e"
+        },
+        {
+          "title": "带镂空花纹的灰砖墙",
+          "film": "wuhou-5207e-6b091f2e6efd5f1f",
+          "simulation": "wuhou-5207e-0ad0d6fbe3c64875"
+        },
+        {
+          "title": "红墙上方的院落屋顶",
+          "film": "wuhou-5207e-e9accb280ed9f988",
+          "simulation": "wuhou-5207e-9fe0d09d8af245c8"
+        },
+        {
+          "title": "红墙墙根与石块",
+          "film": "wuhou-5207e-3fc1b0a0073c88c5",
+          "simulation": "wuhou-5207e-90e663377ac5448d"
+        },
+        {
+          "title": "红墙圆门",
+          "film": "wuhou-5207e-da2ec00a2865bcbd",
+          "simulation": "wuhou-5207e-dc3c7eceda4e33c1"
+        },
+        {
+          "title": "逆光翘檐和天空",
+          "film": "wuhou-5207e-f74e340253887301",
+          "simulation": "wuhou-5207e-21e64d2dc77dd55c"
+        },
+        {
+          "title": "林下土坡和枯树",
+          "film": "wuhou-5207e-fa3dfb1b96ef86b8",
+          "simulation": "wuhou-5207e-f358f0d885143c71"
+        },
+        {
+          "title": "竹林和前景大石",
+          "film": "wuhou-5207e-67a53f89c6af80b3",
+          "simulation": "wuhou-5207e-ecbec54bb8768afc"
+        },
+        {
+          "title": "斜光里的竹子",
+          "film": "wuhou-5207e-bc0f4ee33a481ea1",
+          "simulation": "wuhou-5207e-09dfc33493d71b23"
+        },
+        {
+          "title": "竹林前的叶丛",
+          "film": "wuhou-5207e-bd178e526a5cb50e",
+          "simulation": "wuhou-5207e-27c891d003acd545"
+        },
+        {
+          "title": "木栅栏里的石塔",
+          "film": "wuhou-5207e-c305f6dc8b75f572",
+          "simulation": "wuhou-5207e-336b662354f459f9"
+        }
+      ]
+    },
+    "photos": [
+      {
+        "id": "wuhou-5207e-c17ae28a50d485ec",
+        "title": "红墙、树干和草地 · 胶片实拍",
+        "alt": "红墙、树干和草地，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-c17ae28a50d485ec-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-c17ae28a50d485ec-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-c17ae28a50d485ec-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-9878a7199b6710d1",
+        "title": "红墙、树干和草地 · Gloam 模拟",
+        "alt": "红墙、树干和草地，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2055,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-9878a7199b6710d1-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-9878a7199b6710d1-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-9878a7199b6710d1-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/764 s",
+          "iso": "64",
+          "date": "2026-11-28T14:48",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-706061b15e684905",
+        "title": "拱门前的游客 · 胶片实拍",
+        "alt": "拱门前的游客，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-706061b15e684905-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-706061b15e684905-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-706061b15e684905-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-15b01ad927dd22f4",
+        "title": "拱门前的游客 · Gloam 模拟",
+        "alt": "拱门前的游客，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2055,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-15b01ad927dd22f4-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-15b01ad927dd22f4-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-15b01ad927dd22f4-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/204 s",
+          "iso": "40",
+          "date": "2026-11-28T14:49",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-371b59aa6038d99d",
+        "title": "林间排队的人群 · 胶片实拍",
+        "alt": "林间排队的人群，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-371b59aa6038d99d-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-371b59aa6038d99d-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-371b59aa6038d99d-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-983609db84ddf5e4",
+        "title": "林间排队的人群 · Gloam 模拟",
+        "alt": "林间排队的人群，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2028,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-983609db84ddf5e4-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-983609db84ddf5e4-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-983609db84ddf5e4-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/188 s",
+          "iso": "40",
+          "date": "2026-11-28T14:51",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-6864b6408270faa6",
+        "title": "转弯的红墙步道 · 胶片实拍",
+        "alt": "转弯的红墙步道，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1990,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6864b6408270faa6-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6864b6408270faa6-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6864b6408270faa6-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-8b1503e5b6e8f25d",
+        "title": "转弯的红墙步道 · Gloam 模拟",
+        "alt": "转弯的红墙步道，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2050,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8b1503e5b6e8f25d-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8b1503e5b6e8f25d-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8b1503e5b6e8f25d-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/127 s",
+          "iso": "32",
+          "date": "2026-11-28T14:52",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-6061a61e718b129b",
+        "title": "明良千古匾额 · 胶片实拍",
+        "alt": "明良千古匾额，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6061a61e718b129b-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6061a61e718b129b-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6061a61e718b129b-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-8286f85edaa66d0e",
+        "title": "明良千古匾额 · Gloam 模拟",
+        "alt": "明良千古匾额，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2054,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8286f85edaa66d0e-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8286f85edaa66d0e-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8286f85edaa66d0e-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/60 s",
+          "iso": "160",
+          "date": "2026-11-28T14:52",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-2ec324aaad57a7a1",
+        "title": "长廊里的发光展板 · 胶片实拍",
+        "alt": "长廊里的发光展板，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-2ec324aaad57a7a1-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-2ec324aaad57a7a1-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-2ec324aaad57a7a1-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-8c4c382a11edf97d",
+        "title": "长廊里的发光展板 · Gloam 模拟",
+        "alt": "长廊里的发光展板，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2051,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8c4c382a11edf97d-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8c4c382a11edf97d-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8c4c382a11edf97d-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/60 s",
+          "iso": "320",
+          "date": "2026-11-28T14:57",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-0ccaebfd837e1d61",
+        "title": "灰墙石门 · 胶片实拍",
+        "alt": "灰墙石门，5207E 胶片实拍",
+        "caption": "",
+        "width": 1989,
+        "height": 3000,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-0ccaebfd837e1d61-thumb.webp",
+            "width": 425
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-0ccaebfd837e1d61-display.webp",
+            "width": 1061
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-0ccaebfd837e1d61-large.webp",
+            "width": 1989
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-a686a3cbe20b6eb1",
+        "title": "灰墙石门 · Gloam 模拟",
+        "alt": "灰墙石门，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 2064,
+        "height": 3000,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-a686a3cbe20b6eb1-thumb.webp",
+            "width": 440
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-a686a3cbe20b6eb1-display.webp",
+            "width": 1101
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-a686a3cbe20b6eb1-large.webp",
+            "width": 2064
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/373 s",
+          "iso": "50",
+          "date": "2026-11-28T14:58",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-b216cbd5dcaa6994",
+        "title": "丞相咖啡窗口 · 胶片实拍",
+        "alt": "丞相咖啡窗口，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1988,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b216cbd5dcaa6994-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b216cbd5dcaa6994-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b216cbd5dcaa6994-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-b7f7b8f60ec95614",
+        "title": "丞相咖啡窗口 · Gloam 模拟",
+        "alt": "丞相咖啡窗口，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b7f7b8f60ec95614-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b7f7b8f60ec95614-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b7f7b8f60ec95614-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/203 s",
+          "iso": "40",
+          "date": "2026-11-28T14:59",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-7db3bb2b3edcde41",
+        "title": "红墙前的草坪 · 胶片实拍",
+        "alt": "红墙前的草坪，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-b360b479f2d9d374",
+        "title": "红墙前的草坪 · Gloam 模拟",
+        "alt": "红墙前的草坪，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2028,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/177 s",
+          "iso": "64",
+          "date": "2026-11-28T15:01",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-6ac9a56c81deecf9",
+        "title": "树间的石柱和院墙 · 胶片实拍",
+        "alt": "树间的石柱和院墙，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6ac9a56c81deecf9-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6ac9a56c81deecf9-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6ac9a56c81deecf9-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-1664e76102425c3a",
+        "title": "树间的石柱和院墙 · Gloam 模拟",
+        "alt": "树间的石柱和院墙，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2055,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-1664e76102425c3a-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-1664e76102425c3a-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-1664e76102425c3a-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/1001 s",
+          "iso": "50",
+          "date": "2026-11-28T15:03",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-08e8c446cc02d32f",
+        "title": "树影落在灰砖墙上 · 胶片实拍",
+        "alt": "树影落在灰砖墙上，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-08e8c446cc02d32f-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-08e8c446cc02d32f-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-08e8c446cc02d32f-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-8a08ec096298ae6e",
+        "title": "树影落在灰砖墙上 · Gloam 模拟",
+        "alt": "树影落在灰砖墙上，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2032,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8a08ec096298ae6e-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8a08ec096298ae6e-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-8a08ec096298ae6e-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/945 s",
+          "iso": "50",
+          "date": "2026-11-28T15:06",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-6b091f2e6efd5f1f",
+        "title": "带镂空花纹的灰砖墙 · 胶片实拍",
+        "alt": "带镂空花纹的灰砖墙，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6b091f2e6efd5f1f-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6b091f2e6efd5f1f-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-6b091f2e6efd5f1f-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-0ad0d6fbe3c64875",
+        "title": "带镂空花纹的灰砖墙 · Gloam 模拟",
+        "alt": "带镂空花纹的灰砖墙，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2060,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-0ad0d6fbe3c64875-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-0ad0d6fbe3c64875-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-0ad0d6fbe3c64875-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/122 s",
+          "iso": "50",
+          "date": "2026-11-28T15:08",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-e9accb280ed9f988",
+        "title": "红墙上方的院落屋顶 · 胶片实拍",
+        "alt": "红墙上方的院落屋顶，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-e9accb280ed9f988-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-e9accb280ed9f988-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-e9accb280ed9f988-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-9fe0d09d8af245c8",
+        "title": "红墙上方的院落屋顶 · Gloam 模拟",
+        "alt": "红墙上方的院落屋顶，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2032,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-9fe0d09d8af245c8-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-9fe0d09d8af245c8-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-9fe0d09d8af245c8-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/7813 s",
+          "iso": "64",
+          "date": "2026-11-28T15:12",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-3fc1b0a0073c88c5",
+        "title": "红墙墙根与石块 · 胶片实拍",
+        "alt": "红墙墙根与石块，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1990,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-3fc1b0a0073c88c5-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-3fc1b0a0073c88c5-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-3fc1b0a0073c88c5-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-90e663377ac5448d",
+        "title": "红墙墙根与石块 · Gloam 模拟",
+        "alt": "红墙墙根与石块，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2035,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-90e663377ac5448d-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-90e663377ac5448d-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-90e663377ac5448d-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/801 s",
+          "iso": "64",
+          "date": "2026-11-28T15:14",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-da2ec00a2865bcbd",
+        "title": "红墙圆门 · 胶片实拍",
+        "alt": "红墙圆门，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-da2ec00a2865bcbd-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-da2ec00a2865bcbd-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-da2ec00a2865bcbd-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-dc3c7eceda4e33c1",
+        "title": "红墙圆门 · Gloam 模拟",
+        "alt": "红墙圆门，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2041,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-dc3c7eceda4e33c1-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-dc3c7eceda4e33c1-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-dc3c7eceda4e33c1-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/211 s",
+          "iso": "40",
+          "date": "2026-11-28T15:15",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-f74e340253887301",
+        "title": "逆光翘檐和天空 · 胶片实拍",
+        "alt": "逆光翘檐和天空，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-f74e340253887301-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-f74e340253887301-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-f74e340253887301-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-21e64d2dc77dd55c",
+        "title": "逆光翘檐和天空 · Gloam 模拟",
+        "alt": "逆光翘檐和天空，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2041,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-21e64d2dc77dd55c-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-21e64d2dc77dd55c-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-21e64d2dc77dd55c-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/18519 s",
+          "iso": "50",
+          "date": "2026-11-28T15:17",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-fa3dfb1b96ef86b8",
+        "title": "林下土坡和枯树 · 胶片实拍",
+        "alt": "林下土坡和枯树，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-fa3dfb1b96ef86b8-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-fa3dfb1b96ef86b8-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-fa3dfb1b96ef86b8-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-f358f0d885143c71",
+        "title": "林下土坡和枯树 · Gloam 模拟",
+        "alt": "林下土坡和枯树，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2066,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-f358f0d885143c71-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-f358f0d885143c71-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-f358f0d885143c71-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/850 s",
+          "iso": "50",
+          "date": "2026-11-28T15:20",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-67a53f89c6af80b3",
+        "title": "竹林和前景大石 · 胶片实拍",
+        "alt": "竹林和前景大石，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-67a53f89c6af80b3-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-67a53f89c6af80b3-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-67a53f89c6af80b3-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-ecbec54bb8768afc",
+        "title": "竹林和前景大石 · Gloam 模拟",
+        "alt": "竹林和前景大石，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2017,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-ecbec54bb8768afc-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-ecbec54bb8768afc-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-ecbec54bb8768afc-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/1196 s",
+          "iso": "50",
+          "date": "2026-11-28T15:23",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-bc0f4ee33a481ea1",
+        "title": "斜光里的竹子 · 胶片实拍",
+        "alt": "斜光里的竹子，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-bc0f4ee33a481ea1-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-bc0f4ee33a481ea1-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-bc0f4ee33a481ea1-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-09dfc33493d71b23",
+        "title": "斜光里的竹子 · Gloam 模拟",
+        "alt": "斜光里的竹子，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2013,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-09dfc33493d71b23-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-09dfc33493d71b23-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-09dfc33493d71b23-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/629 s",
+          "iso": "50",
+          "date": "2026-11-28T15:23",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-bd178e526a5cb50e",
+        "title": "竹林前的叶丛 · 胶片实拍",
+        "alt": "竹林前的叶丛，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-bd178e526a5cb50e-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-bd178e526a5cb50e-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-bd178e526a5cb50e-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-27c891d003acd545",
+        "title": "竹林前的叶丛 · Gloam 模拟",
+        "alt": "竹林前的叶丛，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 1986,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-27c891d003acd545-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-27c891d003acd545-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-27c891d003acd545-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/654 s",
+          "iso": "50",
+          "date": "2026-11-28T15:25",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      },
+      {
+        "id": "wuhou-5207e-c305f6dc8b75f572",
+        "title": "木栅栏里的石塔 · 胶片实拍",
+        "alt": "木栅栏里的石塔，5207E 胶片实拍",
+        "caption": "",
+        "width": 3000,
+        "height": 1989,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-c305f6dc8b75f572-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-c305f6dc8b75f572-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-c305f6dc8b75f572-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Olympus 35 RC",
+          "film": "Kodak 5207E",
+          "focalLength": "42mm",
+          "date": "2026-11-28",
+          "dateSource": "manual"
+        },
+        "medium": "film"
+      },
+      {
+        "id": "wuhou-5207e-336b662354f459f9",
+        "title": "木栅栏里的石塔 · Gloam 模拟",
+        "alt": "木栅栏里的石塔，Gloam T3 5207E 模拟",
+        "caption": "",
+        "width": 3000,
+        "height": 2018,
+        "variants": [
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-336b662354f459f9-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-336b662354f459f9-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/wuhou-5207e/wuhou-5207e-336b662354f459f9-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "Gloam T3",
+          "filter": "5207E",
+          "focalLength": "50mm",
+          "aperture": "f/1.6",
+          "shutter": "1/629 s",
+          "iso": "50",
+          "date": "2026-11-28T15:29",
+          "dateSource": "exif"
+        },
+        "medium": "digital"
+      }
+    ]
   }
 ]
