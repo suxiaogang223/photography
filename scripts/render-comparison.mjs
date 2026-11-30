@@ -1,7 +1,7 @@
 import { escapeHtml as e, scriptJson } from './lib.mjs';
 
 export function renderComparison(collection, photos, image) {
-  const { pairs } = collection.comparison;
+  const { pairs, supplementTitle } = collection.comparison;
   const byId = new Map(photos.map(photo => [photo.id, photo]));
   const number = index => String(index + 1).padStart(2, '0');
   const renderPair = (pair, index) => {
@@ -13,7 +13,8 @@ export function renderComparison(collection, photos, image) {
       <figcaption class="comparison-caption">${number(index)}</figcaption>
     </figure>`;
   };
-  return `<section class="collection-gallery comparison-grid" id="comparison-gallery" aria-label="胶片和模拟对照">
+  return `<section class="collection-gallery comparison-grid" id="comparison-gallery" aria-label="胶片对比">
+    ${supplementTitle ? '<h2 class="collection-section-title">胶片对比</h2>' : ''}
     ${pairs.map(renderPair).join('')}
   </section>
   <script type="application/json" id="comparison-pairs">${scriptJson(pairs.map(({ film, simulation }) => [film, simulation]))}</script>`;

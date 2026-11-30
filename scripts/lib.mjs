@@ -101,7 +101,11 @@ function validateComparison(collection) {
     media.delete(pair.film);
     media.delete(pair.simulation);
   }
-  if (media.size) fail();
+  if (comparison.supplementTitle === undefined) {
+    if (media.size) fail();
+  } else if (!isText(comparison.supplementTitle) || !media.size) {
+    throw new Error(`对照系列的补遗需要标题和照片：${collection.id}`);
+  }
 }
 
 export async function loadContent(root = ROOT) {

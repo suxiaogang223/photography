@@ -117,6 +117,7 @@ function showPhoto() {
   image.width = photo.width;
   image.height = photo.height;
   const isComparison = selection === comparison?.photos;
+  if (comparisonToggle) comparisonToggle.hidden = !isComparison;
   document.querySelector('#lightbox-title').textContent = isComparison
     ? String(Math.floor(position / 2) + 1).padStart(2, '0')
     : photo.title;
@@ -177,7 +178,7 @@ document.querySelectorAll('[data-photo]').forEach(button => {
   button.addEventListener('click', () => {
     const photo = data.photos.find(item => item.id === button.dataset.photo);
     if (!photo) return;
-    const grid = button.closest('.contact-grid');
+    const grid = button.closest('.contact-grid, .collection-gallery');
     const visibleIds = grid ? [...grid.querySelectorAll('figure:not([hidden]) [data-photo]')].map(item => item.dataset.photo) : null;
     selection = visibleIds ? visibleIds.map(id => data.photos.find(item => item.id === id)) : data.photos.filter(item => item.collection === photo.collection);
     position = selection.findIndex(item => item.id === photo.id);
