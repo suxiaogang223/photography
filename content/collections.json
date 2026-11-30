@@ -9591,9 +9591,9 @@
     "comparison": {
       "pairs": [
         {
-          "title": "红墙、树干和草地",
-          "film": "wuhou-5207e-c17ae28a50d485ec",
-          "simulation": "wuhou-5207e-9878a7199b6710d1"
+          "title": "红墙前的草坪",
+          "film": "wuhou-5207e-7db3bb2b3edcde41",
+          "simulation": "wuhou-5207e-b360b479f2d9d374"
         },
         {
           "title": "林间排队的人群",
@@ -9627,11 +9627,6 @@
           "title": "丞相咖啡窗口",
           "film": "wuhou-5207e-b216cbd5dcaa6994",
           "simulation": "wuhou-5207e-b7f7b8f60ec95614"
-        },
-        {
-          "title": "红墙前的草坪",
-          "film": "wuhou-5207e-7db3bb2b3edcde41",
-          "simulation": "wuhou-5207e-b360b479f2d9d374"
         },
         {
           "title": "树间的石柱和院墙",
@@ -9694,23 +9689,23 @@
     },
     "photos": [
       {
-        "id": "wuhou-5207e-c17ae28a50d485ec",
-        "title": "红墙、树干和草地 · 胶片实拍",
-        "alt": "红墙、树干和草地，5207E 胶片实拍",
+        "id": "wuhou-5207e-7db3bb2b3edcde41",
+        "title": "红墙前的草坪 · 胶片实拍",
+        "alt": "红墙前的草坪，5207E 胶片实拍",
         "caption": "",
         "width": 3000,
         "height": 1989,
         "variants": [
           {
-            "src": "media/wuhou-5207e/wuhou-5207e-c17ae28a50d485ec-thumb.webp",
+            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-thumb.webp",
             "width": 640
           },
           {
-            "src": "media/wuhou-5207e/wuhou-5207e-c17ae28a50d485ec-display.webp",
+            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-display.webp",
             "width": 1600
           },
           {
-            "src": "media/wuhou-5207e/wuhou-5207e-c17ae28a50d485ec-large.webp",
+            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-large.webp",
             "width": 3000
           }
         ],
@@ -9724,23 +9719,23 @@
         "medium": "film"
       },
       {
-        "id": "wuhou-5207e-9878a7199b6710d1",
-        "title": "红墙、树干和草地 · Gloam 模拟",
-        "alt": "红墙、树干和草地，Gloam T3 5207E 模拟",
+        "id": "wuhou-5207e-b360b479f2d9d374",
+        "title": "红墙前的草坪 · Gloam 模拟",
+        "alt": "红墙前的草坪，Gloam T3 5207E 模拟",
         "caption": "",
         "width": 3000,
-        "height": 2055,
+        "height": 2028,
         "variants": [
           {
-            "src": "media/wuhou-5207e/wuhou-5207e-9878a7199b6710d1-thumb.webp",
+            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-thumb.webp",
             "width": 640
           },
           {
-            "src": "media/wuhou-5207e/wuhou-5207e-9878a7199b6710d1-display.webp",
+            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-display.webp",
             "width": 1600
           },
           {
-            "src": "media/wuhou-5207e/wuhou-5207e-9878a7199b6710d1-large.webp",
+            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-large.webp",
             "width": 3000
           }
         ],
@@ -9749,9 +9744,9 @@
           "filter": "5207E",
           "focalLength": "50mm",
           "aperture": "f/1.6",
-          "shutter": "1/764 s",
+          "shutter": "1/177 s",
           "iso": "64",
-          "date": "2026-11-28T14:48",
+          "date": "2026-11-28T15:01",
           "dateSource": "exif"
         },
         "medium": "digital"
@@ -10130,69 +10125,6 @@
           "shutter": "1/203 s",
           "iso": "40",
           "date": "2026-11-28T14:59",
-          "dateSource": "exif"
-        },
-        "medium": "digital"
-      },
-      {
-        "id": "wuhou-5207e-7db3bb2b3edcde41",
-        "title": "红墙前的草坪 · 胶片实拍",
-        "alt": "红墙前的草坪，5207E 胶片实拍",
-        "caption": "",
-        "width": 3000,
-        "height": 1989,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-7db3bb2b3edcde41-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Olympus 35 RC",
-          "film": "Kodak 5207E",
-          "focalLength": "42mm",
-          "date": "2026-11-28",
-          "dateSource": "manual"
-        },
-        "medium": "film"
-      },
-      {
-        "id": "wuhou-5207e-b360b479f2d9d374",
-        "title": "红墙前的草坪 · Gloam 模拟",
-        "alt": "红墙前的草坪，Gloam T3 5207E 模拟",
-        "caption": "",
-        "width": 3000,
-        "height": 2028,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-b360b479f2d9d374-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Gloam T3",
-          "filter": "5207E",
-          "focalLength": "50mm",
-          "aperture": "f/1.6",
-          "shutter": "1/177 s",
-          "iso": "64",
-          "date": "2026-11-28T15:01",
           "dateSource": "exif"
         },
         "medium": "digital"
