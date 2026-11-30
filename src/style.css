@@ -120,9 +120,6 @@ main{overflow:hidden}.intro{width:86%;max-width:1530px;margin:76px auto 56px;dis
 .comparison-viewer header h2{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(19px,2.8vw,34px);line-height:1.35}
 #comparison-close{width:44px;height:44px;color:var(--muted);font-size:27px;font-weight:200}
 #comparison-close:hover{color:var(--ink)}
-.comparison-mode,#lightbox-comparison{display:block;width:auto;height:auto;min-height:36px;margin-left:auto;padding:0 12px;border:1px solid #ffffff70;background:#080808dc;color:var(--ink);opacity:1;font:12px var(--sans)}
-.comparison-mode:hover,#lightbox-comparison:hover{background:#262626}
-#lightbox-comparison[hidden]{display:none}
 .comparison-viewer-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:clamp(8px,1.4vw,22px);min-height:0}
 .comparison-viewer-images figure{min-width:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:9px;margin:0}
 .comparison-viewer-image{position:relative;display:grid;place-items:center;min-height:0;padding:0;cursor:zoom-in}

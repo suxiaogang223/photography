@@ -10,12 +10,10 @@ export function setupComparison(photos, { open, select, dismiss }) {
   const title = viewer.querySelector('#comparison-title');
   const count = viewer.querySelector('#comparison-count');
   const close = viewer.querySelector('#comparison-close');
-  const single = viewer.querySelector('#comparison-single');
   const previous = viewer.querySelector('[data-comparison-step="-1"]');
   const next = viewer.querySelector('[data-comparison-step="1"]');
   const figures = viewer.querySelectorAll('figure');
   let position = 0;
-  let singleSide = 0;
 
   function showPair(index) {
     const pair = pairs[index];
@@ -51,7 +49,6 @@ export function setupComparison(photos, { open, select, dismiss }) {
 
   for (const button of document.querySelectorAll('[data-comparison-index]')) {
     button.addEventListener('click', () => {
-      singleSide = 0;
       showPair(Number(button.dataset.comparisonIndex));
       open(button);
     });
@@ -60,7 +57,6 @@ export function setupComparison(photos, { open, select, dismiss }) {
   const step = delta => showPair(position + delta);
   previous.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
-  single.addEventListener('click', () => select(position * 2 + singleSide));
   close.addEventListener('click', dismiss);
 
   return {
@@ -68,9 +64,8 @@ export function setupComparison(photos, { open, select, dismiss }) {
     close,
     step,
     showForPhoto(index) {
-      singleSide = index % 2;
       showPair(Math.floor(index / 2));
-      single.focus();
+      figures[index % 2].querySelector('button').focus();
     },
   };
 }

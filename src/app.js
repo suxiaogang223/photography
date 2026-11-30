@@ -36,7 +36,6 @@ let printUrl = null;
 let printFilename = '';
 let printSaved = false;
 
-const comparisonToggle = document.querySelector('#lightbox-comparison');
 const comparison = setupComparison(data.photos, {
   open(button) {
     selection = comparison.photos;
@@ -47,13 +46,9 @@ const comparison = setupComparison(data.photos, {
     dialog.classList.remove('comparing');
     showPhoto();
     setControlsVisible(true);
-    comparisonToggle.focus();
+    close.focus();
   },
   dismiss: () => dialog.close(),
-});
-comparisonToggle?.addEventListener('click', () => {
-  dialog.classList.add('comparing');
-  comparison.showForPhoto(position);
 });
 
 imageWrap.tabIndex = 0;
@@ -117,7 +112,8 @@ function showPhoto() {
   image.width = photo.width;
   image.height = photo.height;
   const isComparison = selection === comparison?.photos;
-  if (comparisonToggle) comparisonToggle.hidden = !isComparison;
+  close.setAttribute('aria-label', isComparison ? '返回并排对照' : '关闭照片查看器');
+  dialog.querySelector('.keyboard-hint').textContent = isComparison ? '← → 切换 · Esc 返回并排' : '← → 切换 · Esc 关闭';
   document.querySelector('#lightbox-title').textContent = isComparison
     ? String(Math.floor(position / 2) + 1).padStart(2, '0')
     : photo.title;
@@ -188,7 +184,19 @@ document.querySelectorAll('[data-photo]').forEach(button => {
 
 previous.addEventListener('click', () => changePhoto(-1));
 next.addEventListener('click', () => changePhoto(1));
-close.addEventListener('click', () => dialog.close());
+function returnToComparison() {
+  if (selection !== comparison?.photos || dialog.classList.contains('comparing')) return false;
+  dialog.classList.add('comparing');
+  comparison.showForPhoto(position);
+  return true;
+}
+
+close.addEventListener('click', () => {
+  if (!returnToComparison()) dialog.close();
+});
+dialog.addEventListener('cancel', event => {
+  if (returnToComparison()) event.preventDefault();
+});
 printButton.addEventListener('click', async () => {
   const photo = selection[position];
   if (!photo || photo.placeholder || printing) return;

@@ -21,7 +21,7 @@ export function renderComparison(collection, photos, image) {
 
 export function renderComparisonViewer() {
   return `<div class="comparison-viewer">
-    <header><h2 id="comparison-title"></h2><button id="comparison-single" class="comparison-mode" type="button">单张</button><button id="comparison-close" type="button" aria-label="关闭对照">×</button></header>
+    <header><h2 id="comparison-title"></h2><button id="comparison-close" type="button" aria-label="关闭对照">×</button></header>
     <div class="comparison-viewer-images">${['胶片实拍', 'Gloam 模拟'].map(label => `<figure>
       <button type="button" class="comparison-viewer-image" aria-label="单张查看${label}"><img alt=""><span class="comparison-error" hidden>图片暂时无法加载</span></button>
       <figcaption><strong>${label}</strong><span></span></figcaption>
