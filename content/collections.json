@@ -9697,7 +9697,7 @@
         }
       ],
       "supplementTitle": "武侯祠补遗",
-      "supplementNote": "这里还有一些没有对照的照片，我把它们称为补遗。"
+      "supplementNote": "我把它们称为「补遗」"
     },
     "photos": [
       {
@@ -11174,74 +11174,8 @@
         "medium": "film"
       },
       {
-        "id": "wuhou-5207e-729c1e40c3af4fda",
-        "title": "武侯祠补遗 · 06",
-        "alt": "穿绿背心的人走在树木间的斜坡上",
-        "caption": "",
-        "width": 3000,
-        "height": 2059,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-729c1e40c3af4fda-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-729c1e40c3af4fda-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-729c1e40c3af4fda-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Gloam T3",
-          "filter": "5207E",
-          "date": "2026-11-28T15:20",
-          "dateSource": "exif",
-          "focalLength": "50mm",
-          "aperture": "f/1.6",
-          "shutter": "1/820 s",
-          "iso": "50"
-        },
-        "medium": "digital"
-      },
-      {
-        "id": "wuhou-5207e-ea99f9b6bc0ca3b4",
-        "title": "武侯祠补遗 · 07",
-        "alt": "阳光照过竹林前的灌木和小树",
-        "caption": "",
-        "width": 3000,
-        "height": 2058,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-ea99f9b6bc0ca3b4-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-ea99f9b6bc0ca3b4-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-ea99f9b6bc0ca3b4-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Gloam T3",
-          "filter": "5207E",
-          "date": "2026-11-28T15:27",
-          "dateSource": "exif",
-          "focalLength": "50mm",
-          "aperture": "f/1.6",
-          "shutter": "1/920 s",
-          "iso": "50"
-        },
-        "medium": "digital"
-      },
-      {
         "id": "wuhou-5207e-38ad1e68f2082648",
-        "title": "武侯祠补遗 · 08",
+        "title": "武侯祠补遗 · 06",
         "alt": "一位老人坐在竹林旁的石凳上",
         "caption": "",
         "width": 2013,
@@ -11274,7 +11208,7 @@
       },
       {
         "id": "wuhou-5207e-eeab4f721256bbed",
-        "title": "武侯祠补遗 · 09",
+        "title": "武侯祠补遗 · 07",
         "alt": "戴帽子的人站在园林小径上",
         "caption": "",
         "width": 2056,
@@ -11307,7 +11241,7 @@
       },
       {
         "id": "wuhou-5207e-0ff8d47b14884287",
-        "title": "武侯祠补遗 · 10",
+        "title": "武侯祠补遗 · 08",
         "alt": "蓝天下的弧形院墙和伸进画面的树枝",
         "caption": "",
         "width": 3000,
@@ -11340,7 +11274,7 @@
       },
       {
         "id": "wuhou-5207e-a50608ff1dc5b8dd",
-        "title": "武侯祠补遗 · 11",
+        "title": "武侯祠补遗 · 09",
         "alt": "游人经过挂着红色窗纸的老屋",
         "caption": "",
         "width": 3000,
@@ -11373,7 +11307,7 @@
       },
       {
         "id": "wuhou-5207e-be6fa0426f64559d",
-        "title": "武侯祠补遗 · 12",
+        "title": "武侯祠补遗 · 10",
         "alt": "摆满葫芦和小饰品的街边摊位",
         "caption": "",
         "width": 3000,
@@ -11406,7 +11340,7 @@
       },
       {
         "id": "wuhou-5207e-abd08e99c9343296",
-        "title": "武侯祠补遗 · 13",
+        "title": "武侯祠补遗 · 11",
         "alt": "手里举着一台银黑色 Olympus 35 RC 相机",
         "caption": "",
         "width": 3000,
@@ -11439,7 +11373,7 @@
       },
       {
         "id": "wuhou-5207e-d8cf465d90bb3e4e",
-        "title": "武侯祠补遗 · 14",
+        "title": "武侯祠补遗 · 12",
         "alt": "挑着两筐东西的人走过斑马线",
         "caption": "",
         "width": 3000,
@@ -11472,7 +11406,7 @@
       },
       {
         "id": "wuhou-5207e-a034bcb28bd27bd3",
-        "title": "武侯祠补遗 · 15",
+        "title": "武侯祠补遗 · 13",
         "alt": "身穿红衣的人举着裹好的糖葫芦站在街边",
         "caption": "",
         "width": 2000,
@@ -11505,7 +11439,7 @@
       },
       {
         "id": "wuhou-5207e-94d267610fc3e6ef",
-        "title": "武侯祠补遗 · 16",
+        "title": "武侯祠补遗 · 14",
         "alt": "卖糖葫芦的人把糖葫芦递给路人",
         "caption": "",
         "width": 3000,
