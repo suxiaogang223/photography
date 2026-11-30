@@ -213,11 +213,12 @@ printButton.addEventListener('click', async () => {
       source.onerror = () => reject(new Error('照片加载失败'));
       source.src = photo.variants.at(-1).src;
     });
-    const blob = await renderPrint(photo, data.brand, source);
+    const title = photo.printTitle || photo.title;
+    const blob = await renderPrint({ ...photo, title }, data.brand, source);
     if (!dialog.open || selection[position]?.id !== photo.id) return;
     printUrl = URL.createObjectURL(blob);
     printFilename = `${photo.id.replace(/[^a-z0-9_-]/gi, '-')}-print.jpg`;
-    printPreview.alt = `${photo.title}的冲洗照片预览`;
+    printPreview.alt = `${title}的冲洗照片预览`;
     printPreview.src = printUrl;
     printStatus.textContent = '冲洗预览已准备好';
     printDialog.showModal();

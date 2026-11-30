@@ -15,10 +15,23 @@ export function renderSite({ site, collections }, base = '/photography/') {
     Number(left.kind === 'others') - Number(right.kind === 'others')
     || seriesDate(right).localeCompare(seriesDate(left))
     || (right.dateRange?.end || '').localeCompare(left.dateRange?.end || ''));
-  const photos = active.flatMap(collection => collection.photos.map(photo => ({ ...photo, collection: collection.id, collectionTitle: collection.title, collectionSubtitle: collection.subtitle, year: collection.year, medium: photoMedium(photo, collection) })));
+  const count = number => String(number).padStart(2, '0');
+  const photos = active.flatMap(collection => {
+    const printTitles = new Map();
+    if (collection.kind === 'comparison') {
+      for (const [index, { film, simulation }] of collection.comparison.pairs.entries()) {
+        const title = `${collection.title} · ${count(index + 1)}`;
+        printTitles.set(film, title);
+        printTitles.set(simulation, title);
+      }
+    }
+    return collection.photos.map(photo => {
+      const printTitle = printTitles.get(photo.id);
+      return { ...photo, ...(printTitle && { printTitle }), collection: collection.id, collectionTitle: collection.title, collectionSubtitle: collection.subtitle, year: collection.year, medium: photoMedium(photo, collection) };
+    });
+  });
   const published = photos.filter(photo => !photo.placeholder);
   const demo = photos.some(photo => photo.placeholder);
-  const count = number => String(number).padStart(2, '0');
   // The undated Others shelf is always 00 and never renumbers dated series.
   const numbered = active.filter(collection => collection.kind !== 'others');
   const seriesNumbers = new Map(active.map(collection => [collection.id, collection.kind === 'others'
