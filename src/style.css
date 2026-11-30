@@ -22,8 +22,6 @@ main{overflow:hidden}.intro{width:86%;max-width:1530px;margin:76px auto 56px;dis
 .photo-open.film-frame{background-color:#101010;background-image:radial-gradient(ellipse 4px 3px at center,#666666 72%,transparent 78%),radial-gradient(ellipse 4px 3px at center,#666666 72%,transparent 78%);background-size:22px 9px;background-position:left 5px top 5px,left 5px bottom 5px;background-repeat:repeat-x;box-shadow:0 10px 30px #0007;border:1px solid #393939}
 .photo-open.film-frame{padding:18px 11px}
 .photo-open.film-frame img{object-fit:contain;background:#080808}
-.contact-photo .photo-open.film-frame{aspect-ratio:auto}
-.contact-photo .photo-open.film-frame img{height:auto}
 .collection-photo .photo-open.film-frame{background-color:#101010}
 @media(max-width:700px){.photo-open.film-frame{padding:12px 7px;background-size:17px 7px;background-position:left 4px top 3px,left 4px bottom 3px}}
 .photo-open.film-frame.film-portrait{padding:11px 18px;background-size:9px 22px;background-position:left 5px top 5px,right 5px top 5px;background-repeat:repeat-y}

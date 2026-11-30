@@ -227,9 +227,13 @@ test('a digital photo inside a film series keeps its own medium and no film fram
   collection.photos[1].medium = 'digital';
   collection.photos[1].capture = { camera: 'DazzCam', filter: 'GRD', focalLength: '35mm' };
   validateContent(content.site, content.collections);
-  const page = renderSite(content).get(`series/${collection.id}/index.html`);
+  const pages = renderSite(content);
+  const page = pages.get(`series/${collection.id}/index.html`);
   assert.match(page, new RegExp(`class="photo-open film-frame" data-photo="${collection.photos[0].id}"`));
   assert.match(page, new RegExp(`class="photo-open" data-photo="${collection.photos[1].id}"`));
+  const index = pages.get('index/index.html');
+  assert.match(index, new RegExp(`class="photo-open" data-photo="${collection.photos[0].id}"`));
+  assert.doesNotMatch(index, /class="photo-open film-frame/);
   const runtime = JSON.parse(page.match(/<script id="gallery-data" type="application\/json">(.*?)<\/script>/s)[1]);
   assert.equal(runtime.photos.find(photo => photo.id === collection.photos[0].id).medium, 'film');
   assert.deepEqual(runtime.photos.find(photo => photo.id === collection.photos[1].id).capture, { camera: 'DazzCam', filter: 'GRD', focalLength: '35mm' });
