@@ -10,7 +10,7 @@ export function renderComparison(collection, photos, image) {
     return `<figure class="comparison-pair">
       <button type="button" class="comparison-open" data-comparison-index="${index}" aria-haspopup="dialog"
         aria-label="放大对照 ${number(index)} · ${e(pair.title)}">${frames}<span class="photo-expand" aria-hidden="true">↗</span></button>
-      <figcaption class="comparison-caption">${number(index)}${pair.caption ? `<p class="photo-caption">${e(pair.caption)}</p>` : ''}</figcaption>
+      <figcaption class="gallery-caption"><span class="photo-meta">${number(index)}</span>${pair.caption ? `<p class="photo-caption">${e(pair.caption)}</p>` : ''}</figcaption>
     </figure>`;
   };
   return `<section class="collection-gallery comparison-grid" id="comparison-gallery" aria-label="胶片对比">
