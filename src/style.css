@@ -103,8 +103,7 @@ main{overflow:hidden}.intro{width:86%;max-width:1530px;margin:76px auto 56px;dis
 #lightbox-caption[hidden],#lightbox-caption-toggle[hidden]{display:none}
 
 .collection-intro>p+p:not(.eyebrow){margin-top:.85em}
-.collection-section-title{margin:0 0 clamp(18px,3vw,36px);padding-top:clamp(18px,3vw,32px);border-top:1px solid var(--line);font:400 clamp(24px,3vw,36px)/1.3 var(--serif)}
-.comparison-grid .collection-section-title{margin-bottom:0}
+.collection-section-note{margin:0 0 clamp(18px,3vw,36px);padding-top:clamp(18px,3vw,32px);border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.8}
 .comparison-caption,.comparison-viewer figcaption,.comparison-viewer nav{font-family:var(--mono);font-size:11px;line-height:1.5}
 .comparison-pair{min-width:0;margin:0}
 .comparison-caption{margin-top:10px;color:var(--muted)}

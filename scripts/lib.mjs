@@ -106,6 +106,9 @@ function validateComparison(collection) {
   } else if (!isText(comparison.supplementTitle) || !media.size) {
     throw new Error(`对照系列的补遗需要标题和照片：${collection.id}`);
   }
+  if (comparison.supplementNote !== undefined && (!comparison.supplementTitle || !isText(comparison.supplementNote))) {
+    throw new Error(`对照系列的补遗说明无效：${collection.id}`);
+  }
 }
 
 export async function loadContent(root = ROOT) {
