@@ -9596,11 +9596,6 @@
           "simulation": "wuhou-5207e-9878a7199b6710d1"
         },
         {
-          "title": "拱门前的游客",
-          "film": "wuhou-5207e-706061b15e684905",
-          "simulation": "wuhou-5207e-15b01ad927dd22f4"
-        },
-        {
           "title": "林间排队的人群",
           "film": "wuhou-5207e-371b59aa6038d99d",
           "simulation": "wuhou-5207e-983609db84ddf5e4"
@@ -9689,11 +9684,6 @@
           "title": "竹林前的叶丛",
           "film": "wuhou-5207e-bd178e526a5cb50e",
           "simulation": "wuhou-5207e-27c891d003acd545"
-        },
-        {
-          "title": "木栅栏里的石塔",
-          "film": "wuhou-5207e-c305f6dc8b75f572",
-          "simulation": "wuhou-5207e-336b662354f459f9"
         }
       ],
       "supplementTitle": "武侯祠补遗",
@@ -9759,69 +9749,6 @@
           "shutter": "1/764 s",
           "iso": "64",
           "date": "2026-11-28T14:48",
-          "dateSource": "exif"
-        },
-        "medium": "digital"
-      },
-      {
-        "id": "wuhou-5207e-706061b15e684905",
-        "title": "拱门前的游客 · 胶片实拍",
-        "alt": "拱门前的游客，5207E 胶片实拍",
-        "caption": "",
-        "width": 3000,
-        "height": 1989,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-706061b15e684905-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-706061b15e684905-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-706061b15e684905-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Olympus 35 RC",
-          "film": "Kodak 5207E",
-          "focalLength": "42mm",
-          "date": "2026-11-28",
-          "dateSource": "manual"
-        },
-        "medium": "film"
-      },
-      {
-        "id": "wuhou-5207e-15b01ad927dd22f4",
-        "title": "拱门前的游客 · Gloam 模拟",
-        "alt": "拱门前的游客，Gloam T3 5207E 模拟",
-        "caption": "",
-        "width": 3000,
-        "height": 2055,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-15b01ad927dd22f4-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-15b01ad927dd22f4-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-15b01ad927dd22f4-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Gloam T3",
-          "filter": "5207E",
-          "focalLength": "50mm",
-          "aperture": "f/1.6",
-          "shutter": "1/204 s",
-          "iso": "40",
-          "date": "2026-11-28T14:49",
           "dateSource": "exif"
         },
         "medium": "digital"
@@ -10956,69 +10883,6 @@
           "shutter": "1/654 s",
           "iso": "50",
           "date": "2026-11-28T15:25",
-          "dateSource": "exif"
-        },
-        "medium": "digital"
-      },
-      {
-        "id": "wuhou-5207e-c305f6dc8b75f572",
-        "title": "木栅栏里的石塔 · 胶片实拍",
-        "alt": "木栅栏里的石塔，5207E 胶片实拍",
-        "caption": "",
-        "width": 3000,
-        "height": 1989,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-c305f6dc8b75f572-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-c305f6dc8b75f572-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-c305f6dc8b75f572-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Olympus 35 RC",
-          "film": "Kodak 5207E",
-          "focalLength": "42mm",
-          "date": "2026-11-28",
-          "dateSource": "manual"
-        },
-        "medium": "film"
-      },
-      {
-        "id": "wuhou-5207e-336b662354f459f9",
-        "title": "木栅栏里的石塔 · Gloam 模拟",
-        "alt": "木栅栏里的石塔，Gloam T3 5207E 模拟",
-        "caption": "",
-        "width": 3000,
-        "height": 2018,
-        "variants": [
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-336b662354f459f9-thumb.webp",
-            "width": 640
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-336b662354f459f9-display.webp",
-            "width": 1600
-          },
-          {
-            "src": "media/wuhou-5207e/wuhou-5207e-336b662354f459f9-large.webp",
-            "width": 3000
-          }
-        ],
-        "capture": {
-          "camera": "Gloam T3",
-          "filter": "5207E",
-          "focalLength": "50mm",
-          "aperture": "f/1.6",
-          "shutter": "1/629 s",
-          "iso": "50",
-          "date": "2026-11-28T15:29",
           "dateSource": "exif"
         },
         "medium": "digital"
