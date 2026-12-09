@@ -11270,5 +11270,758 @@
         "medium": "digital"
       }
     ]
+  },
+  {
+    "id": "yangtze-yibin",
+    "title": "长江——宜宾",
+    "subtitle": "YANGTZE RIVER · YIBIN",
+    "year": "",
+    "medium": "digital",
+    "description": "我非常喜欢坎德尔的《扬子江—漫长的河流》。坎德尔以整条长江为拍摄对象，沿江展开长期而系统的观察，将自然景观、城市变迁与沿岸人们的生活纳入同一组影像之中。\n\n他让大河摄影超越了单纯的风景记录，形成了一种宏观而又具有人文关怀的视觉叙事方式，也为后来者提供了重要的创作范本。\n\n读完画册，我也想沿着长江走走，用自己的镜头建立一个属于自己的长江系列。\n\n于是我来到了长江的第一站—宜宾。",
+    "cover": "yangtze-yibin-a4ca7f249d4e39d6",
+    "photos": [
+      {
+        "id": "yangtze-yibin-c794140d4a7ec4ec",
+        "title": "长江——宜宾 · 01",
+        "alt": "石墙沿着窄巷伸向台阶，一棵斜生的大树探过巷道",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-c794140d4a7ec4ec-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-c794140d4a7ec4ec-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-c794140d4a7ec4ec-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/250 s",
+          "iso": "200",
+          "date": "2026-12-05T14:09",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-3a987e4470c635c2",
+        "title": "长江——宜宾 · 02",
+        "alt": "石阶边的方形石槽里长着一簇绿叶",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-3a987e4470c635c2-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-3a987e4470c635c2-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-3a987e4470c635c2-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/320 s",
+          "iso": "200",
+          "date": "2026-12-05T14:11",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-b0922d8d12d22256",
+        "title": "长江——宜宾 · 03",
+        "alt": "江边台阶上聚着游人，彩色气球升在对岸高楼前",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-b0922d8d12d22256-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-b0922d8d12d22256-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-b0922d8d12d22256-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/800 s",
+          "iso": "200",
+          "date": "2026-12-05T14:19",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-0873a177d55c65b2",
+        "title": "长江——宜宾 · 04",
+        "alt": "几位游人站在江边栏杆旁，身后是一座金色球形建筑",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0873a177d55c65b2-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0873a177d55c65b2-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0873a177d55c65b2-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/1250 s",
+          "iso": "200",
+          "date": "2026-12-05T14:23",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-004c47623b465365",
+        "title": "长江——宜宾 · 05",
+        "alt": "背着黑色背包的人倚在栏杆上，望向雾里的江面",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-004c47623b465365-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-004c47623b465365-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-004c47623b465365-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/1000 s",
+          "iso": "200",
+          "date": "2026-12-05T14:33",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-58d2f324ea0fd5de",
+        "title": "长江——宜宾 · 06",
+        "alt": "浅色沙洲伸入平静的江水，对岸的高楼沿水排开",
+        "caption": "",
+        "width": 3000,
+        "height": 1687,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-58d2f324ea0fd5de-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-58d2f324ea0fd5de-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-58d2f324ea0fd5de-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/1000 s",
+          "iso": "200",
+          "date": "2026-12-05T14:34",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-0deccfddabee1401",
+        "title": "长江——宜宾 · 07",
+        "alt": "一艘白色多层客船停在岸边，缆绳斜跨江面",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0deccfddabee1401-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0deccfddabee1401-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0deccfddabee1401-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/1250 s",
+          "iso": "200",
+          "date": "2026-12-05T14:45",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-61c7dc7a27bca97e",
+        "title": "长江——宜宾 · 08",
+        "alt": "人们散在伸向江中的浅滩上，远处山坡隐在雾中",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-61c7dc7a27bca97e-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-61c7dc7a27bca97e-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-61c7dc7a27bca97e-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/500 s",
+          "iso": "200",
+          "date": "2026-12-05T15:02",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-afcc886eeb55e30a",
+        "title": "长江——宜宾 · 09",
+        "alt": "粉色墙脚排着花盆，转角是一扇蓝绿色门",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-afcc886eeb55e30a-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-afcc886eeb55e30a-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-afcc886eeb55e30a-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "24mm",
+          "aperture": "f/5.6",
+          "shutter": "1/160 s",
+          "iso": "200",
+          "date": "2026-12-05T15:27",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-1a2f4ce3c94f9221",
+        "title": "长江——宜宾 · 10",
+        "alt": "从门口望进楼梯间，一段旧石阶通向转角",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-1a2f4ce3c94f9221-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-1a2f4ce3c94f9221-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-1a2f4ce3c94f9221-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "37mm",
+          "aperture": "f/5.6",
+          "shutter": "1/40 s",
+          "iso": "450",
+          "date": "2026-12-05T15:37",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-2de23a6e15351c48",
+        "title": "长江——宜宾 · 11",
+        "alt": "从高处俯看一群人围坐在树下的桌边",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-2de23a6e15351c48-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-2de23a6e15351c48-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-2de23a6e15351c48-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/80 s",
+          "iso": "720",
+          "date": "2026-12-05T15:51",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-7f1d7485c1c0daba",
+        "title": "长江——宜宾 · 12",
+        "alt": "穿蓝衣的人坐在石阶上，身旁竹筐里装着青菜",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-7f1d7485c1c0daba-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-7f1d7485c1c0daba-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-7f1d7485c1c0daba-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/80 s",
+          "iso": "800",
+          "date": "2026-12-05T15:52",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-8ade6d1d4badfa65",
+        "title": "长江——宜宾 · 13",
+        "alt": "蓝天下的老楼布满阳台，屋顶高出一座方形塔楼",
+        "caption": "",
+        "width": 2000,
+        "height": 3000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-8ade6d1d4badfa65-thumb.webp",
+            "width": 427
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-8ade6d1d4badfa65-display.webp",
+            "width": 1067
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-8ade6d1d4badfa65-large.webp",
+            "width": 2000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "51mm",
+          "aperture": "f/5.6",
+          "shutter": "1/1000 s",
+          "iso": "200",
+          "date": "2026-12-05T15:55",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-923a29fc9fcff1c5",
+        "title": "长江——宜宾 · 14",
+        "alt": "从街边仰望圆弧形楼面，右侧立着中国邮政的竖招牌",
+        "caption": "",
+        "width": 2000,
+        "height": 3000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-923a29fc9fcff1c5-thumb.webp",
+            "width": 427
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-923a29fc9fcff1c5-display.webp",
+            "width": 1067
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-923a29fc9fcff1c5-large.webp",
+            "width": 2000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "51mm",
+          "aperture": "f/5.6",
+          "shutter": "1/2000 s",
+          "iso": "200",
+          "date": "2026-12-05T15:56",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-3ad1f1155e427547",
+        "title": "长江——宜宾 · 15",
+        "alt": "黑白画面里，人们围在树下的桌子旁，有人站着观看",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-3ad1f1155e427547-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-3ad1f1155e427547-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-3ad1f1155e427547-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/40 s",
+          "iso": "640",
+          "date": "2026-12-05T15:57",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-2cbb7834b5e34c52",
+        "title": "长江——宜宾 · 16",
+        "alt": "黑白画面里，一人低头坐在树下的石台边，腿向侧面伸出",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-2cbb7834b5e34c52-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-2cbb7834b5e34c52-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-2cbb7834b5e34c52-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/80 s",
+          "iso": "250",
+          "date": "2026-12-05T15:58",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-b96b0b7f7dd33747",
+        "title": "长江——宜宾 · 17",
+        "alt": "雾中的货船驶过江面，前景是碎石河滩",
+        "caption": "",
+        "width": 3000,
+        "height": 1687,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-b96b0b7f7dd33747-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-b96b0b7f7dd33747-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-b96b0b7f7dd33747-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "0.0 mm f/0.0",
+          "shutter": "1/250 s",
+          "iso": "100",
+          "date": "2026-12-05T17:45",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-7930965049c1f239",
+        "title": "长江——宜宾 · 18",
+        "alt": "江岸草地上摆着一把白椅，远处有人站在水边",
+        "caption": "",
+        "width": 3000,
+        "height": 2399,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-7930965049c1f239-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-7930965049c1f239-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-7930965049c1f239-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "24mm",
+          "aperture": "f/5.6",
+          "shutter": "1/200 s",
+          "iso": "100",
+          "date": "2026-12-06T11:15",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-6752959bc14a332c",
+        "title": "长江——宜宾 · 19",
+        "alt": "斜拉桥横跨雾中的长江，桥塔在远处楼群前显出轮廓",
+        "caption": "",
+        "width": 3000,
+        "height": 1687,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-6752959bc14a332c-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-6752959bc14a332c-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-6752959bc14a332c-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/200 s",
+          "iso": "100",
+          "date": "2026-12-06T11:18",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-0d1d23abcb5d06d3",
+        "title": "长江——宜宾 · 20",
+        "alt": "江边木杆上套着彩色圆环，旁边挂着一块花布",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0d1d23abcb5d06d3-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0d1d23abcb5d06d3-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-0d1d23abcb5d06d3-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "24mm",
+          "aperture": "f/5.6",
+          "shutter": "1/200 s",
+          "iso": "100",
+          "date": "2026-12-06T11:20",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-de92e0f32986e734",
+        "title": "长江——宜宾 · 21",
+        "alt": "橘猫藏在茂密的绿叶和长条叶片之间",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-de92e0f32986e734-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-de92e0f32986e734-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-de92e0f32986e734-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/250 s",
+          "iso": "100",
+          "date": "2026-12-06T12:01",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-c77532954a758388",
+        "title": "长江——宜宾 · 22",
+        "alt": "雾中的钢桁架桥横跨江面，右侧河岸沿水弯向远处",
+        "caption": "",
+        "width": 3000,
+        "height": 1687,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-c77532954a758388-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-c77532954a758388-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-c77532954a758388-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/250 s",
+          "iso": "100",
+          "date": "2026-12-06T12:25",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-a4ca7f249d4e39d6",
+        "title": "长江——宜宾 · 23",
+        "alt": "粉红色钢拱跨过桥面，透过拱架能看见远处的楼房",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-a4ca7f249d4e39d6-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-a4ca7f249d4e39d6-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-a4ca7f249d4e39d6-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/250 s",
+          "iso": "100",
+          "date": "2026-12-06T12:27",
+          "dateSource": "exif"
+        }
+      }
+    ],
+    "dateRange": {
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "source": "EXIF DateTimeOriginal",
+      "datedPhotos": 23,
+      "totalPhotos": 23
+    },
+    "category": "数码摄影"
   }
 ]
