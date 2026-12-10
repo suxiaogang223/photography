@@ -11409,8 +11409,72 @@
         }
       },
       {
-        "id": "yangtze-yibin-004c47623b465365",
+        "id": "yangtze-yibin-92700d4752e7c071",
         "title": "长江——宜宾 · 05",
+        "alt": "一名男孩靠着江边栏杆回头，远处是金色球形建筑和山上的白塔",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-92700d4752e7c071-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-92700d4752e7c071-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-92700d4752e7c071-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "36mm",
+          "aperture": "f/5.6",
+          "shutter": "1/1000 s",
+          "iso": "200",
+          "date": "2026-12-05T14:23",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-e9cfca1656a86fc3",
+        "title": "长江——宜宾 · 06",
+        "alt": "从上方俯看江边平台，游人在石栏间穿行和驻足",
+        "caption": "",
+        "width": 3000,
+        "height": 2000,
+        "variants": [
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-e9cfca1656a86fc3-thumb.webp",
+            "width": 640
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-e9cfca1656a86fc3-display.webp",
+            "width": 1600
+          },
+          {
+            "src": "media/yangtze-yibin/yangtze-yibin-e9cfca1656a86fc3-large.webp",
+            "width": 3000
+          }
+        ],
+        "capture": {
+          "camera": "NIKON Z fc",
+          "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+          "focalLength": "75mm",
+          "aperture": "f/6.3",
+          "shutter": "1/400 s",
+          "iso": "200",
+          "date": "2026-12-05T14:28",
+          "dateSource": "exif"
+        }
+      },
+      {
+        "id": "yangtze-yibin-004c47623b465365",
+        "title": "长江——宜宾 · 07",
         "alt": "背着黑色背包的人倚在栏杆上，望向雾里的江面",
         "caption": "",
         "width": 3000,
@@ -11442,7 +11506,7 @@
       },
       {
         "id": "yangtze-yibin-58d2f324ea0fd5de",
-        "title": "长江——宜宾 · 06",
+        "title": "长江——宜宾 · 08",
         "alt": "浅色沙洲伸入平静的江水，对岸的高楼沿水排开",
         "caption": "",
         "width": 3000,
@@ -11474,7 +11538,7 @@
       },
       {
         "id": "yangtze-yibin-0deccfddabee1401",
-        "title": "长江——宜宾 · 07",
+        "title": "长江——宜宾 · 09",
         "alt": "一艘白色多层客船停在岸边，缆绳斜跨江面",
         "caption": "",
         "width": 3000,
@@ -11506,7 +11570,7 @@
       },
       {
         "id": "yangtze-yibin-61c7dc7a27bca97e",
-        "title": "长江——宜宾 · 08",
+        "title": "长江——宜宾 · 10",
         "alt": "人们散在伸向江中的浅滩上，远处山坡隐在雾中",
         "caption": "",
         "width": 3000,
@@ -11538,7 +11602,7 @@
       },
       {
         "id": "yangtze-yibin-afcc886eeb55e30a",
-        "title": "长江——宜宾 · 09",
+        "title": "长江——宜宾 · 11",
         "alt": "粉色墙脚排着花盆，转角是一扇蓝绿色门",
         "caption": "",
         "width": 3000,
@@ -11570,7 +11634,7 @@
       },
       {
         "id": "yangtze-yibin-1a2f4ce3c94f9221",
-        "title": "长江——宜宾 · 10",
+        "title": "长江——宜宾 · 12",
         "alt": "从门口望进楼梯间，一段旧石阶通向转角",
         "caption": "",
         "width": 3000,
@@ -11602,7 +11666,7 @@
       },
       {
         "id": "yangtze-yibin-2de23a6e15351c48",
-        "title": "长江——宜宾 · 11",
+        "title": "长江——宜宾 · 13",
         "alt": "从高处俯看一群人围坐在树下的桌边",
         "caption": "",
         "width": 3000,
@@ -11634,7 +11698,7 @@
       },
       {
         "id": "yangtze-yibin-7f1d7485c1c0daba",
-        "title": "长江——宜宾 · 12",
+        "title": "长江——宜宾 · 14",
         "alt": "穿蓝衣的人坐在石阶上，身旁竹筐里装着青菜",
         "caption": "",
         "width": 3000,
@@ -11666,7 +11730,7 @@
       },
       {
         "id": "yangtze-yibin-8ade6d1d4badfa65",
-        "title": "长江——宜宾 · 13",
+        "title": "长江——宜宾 · 15",
         "alt": "蓝天下的老楼布满阳台，屋顶高出一座方形塔楼",
         "caption": "",
         "width": 2000,
@@ -11698,7 +11762,7 @@
       },
       {
         "id": "yangtze-yibin-923a29fc9fcff1c5",
-        "title": "长江——宜宾 · 14",
+        "title": "长江——宜宾 · 16",
         "alt": "从街边仰望圆弧形楼面，右侧立着中国邮政的竖招牌",
         "caption": "",
         "width": 2000,
@@ -11730,7 +11794,7 @@
       },
       {
         "id": "yangtze-yibin-3ad1f1155e427547",
-        "title": "长江——宜宾 · 15",
+        "title": "长江——宜宾 · 17",
         "alt": "黑白画面里，人们围在树下的桌子旁，有人站着观看",
         "caption": "",
         "width": 3000,
@@ -11762,7 +11826,7 @@
       },
       {
         "id": "yangtze-yibin-2cbb7834b5e34c52",
-        "title": "长江——宜宾 · 16",
+        "title": "长江——宜宾 · 18",
         "alt": "黑白画面里，一人低头坐在树下的石台边，腿向侧面伸出",
         "caption": "",
         "width": 3000,
@@ -11794,7 +11858,7 @@
       },
       {
         "id": "yangtze-yibin-b96b0b7f7dd33747",
-        "title": "长江——宜宾 · 17",
+        "title": "长江——宜宾 · 19",
         "alt": "雾中的货船驶过江面，前景是碎石河滩",
         "caption": "",
         "width": 3000,
@@ -11824,7 +11888,7 @@
       },
       {
         "id": "yangtze-yibin-7930965049c1f239",
-        "title": "长江——宜宾 · 18",
+        "title": "长江——宜宾 · 20",
         "alt": "江岸草地上摆着一把白椅，远处有人站在水边",
         "caption": "",
         "width": 3000,
@@ -11856,7 +11920,7 @@
       },
       {
         "id": "yangtze-yibin-6752959bc14a332c",
-        "title": "长江——宜宾 · 19",
+        "title": "长江——宜宾 · 21",
         "alt": "斜拉桥横跨雾中的长江，桥塔在远处楼群前显出轮廓",
         "caption": "",
         "width": 3000,
@@ -11888,7 +11952,7 @@
       },
       {
         "id": "yangtze-yibin-0d1d23abcb5d06d3",
-        "title": "长江——宜宾 · 20",
+        "title": "长江——宜宾 · 22",
         "alt": "江边木杆上套着彩色圆环，旁边挂着一块花布",
         "caption": "",
         "width": 3000,
@@ -11920,7 +11984,7 @@
       },
       {
         "id": "yangtze-yibin-de92e0f32986e734",
-        "title": "长江——宜宾 · 21",
+        "title": "长江——宜宾 · 23",
         "alt": "橘猫藏在茂密的绿叶和长条叶片之间",
         "caption": "",
         "width": 3000,
@@ -11952,7 +12016,7 @@
       },
       {
         "id": "yangtze-yibin-c77532954a758388",
-        "title": "长江——宜宾 · 22",
+        "title": "长江——宜宾 · 24",
         "alt": "雾中的钢桁架桥横跨江面，右侧河岸沿水弯向远处",
         "caption": "",
         "width": 3000,
@@ -11984,7 +12048,7 @@
       },
       {
         "id": "yangtze-yibin-a4ca7f249d4e39d6",
-        "title": "长江——宜宾 · 23",
+        "title": "长江——宜宾 · 25",
         "alt": "粉红色钢拱跨过桥面，透过拱架能看见远处的楼房",
         "caption": "",
         "width": 3000,
@@ -12019,8 +12083,8 @@
       "start": "2026-12-05",
       "end": "2026-12-06",
       "source": "EXIF DateTimeOriginal",
-      "datedPhotos": 23,
-      "totalPhotos": 23
+      "datedPhotos": 25,
+      "totalPhotos": 25
     },
     "category": "数码摄影"
   },
